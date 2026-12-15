@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&center=true&vCenter=true&width=640&lines=Junior+Software+Engineer+%40+Ortomi;Student+at+the+University+of+Adelaide;Full-stack+and+AI+products;TypeScript+%C2%B7+Python+%C2%B7+C%2FC%2B%2B" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&center=true&vCenter=true&width=640&lines=Junior+Software+Engineer+%40+Ortomi;Computer+Science+graduate+%C2%B7+GPA+6.5%2F7;Full-stack+and+AI+products;TypeScript+%C2%B7+Python+%C2%B7+C%2FC%2B%2B" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/hitengupta-"><img src="https://img.shields.io/badge/LinkedIn-Hiten%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-I'm a Junior Software Engineer at Ortomi and a student at the University of Adelaide. I like taking a messy real-world process, mapping it as a state machine, and shipping it as a working product.
+I'm a Junior Software Engineer at Ortomi and a Bachelor of Computer Science (Advanced) graduate from the University of Adelaide, where I finished with a GPA of 6.5 out of 7. I like taking a messy real-world process, mapping it as a state machine, and shipping it as a working product.
 
 ### What I'm building
 
